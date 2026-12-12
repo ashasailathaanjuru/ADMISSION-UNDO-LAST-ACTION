@@ -1,0 +1,5 @@
+
+A101|Ravi Kumar|CSE|1250
+A102|Sita Reddy|ECE|1840
+A103|Arjun Rao|IT|2130
+
